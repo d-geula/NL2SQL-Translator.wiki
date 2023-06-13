@@ -1,10 +1,22 @@
-This design document outlines the plan for developing a system focused on providing statistics and information related to [topic] using LangChain. The system aims to answer user questions by leveraging datasets, relevant text sources, and various tools. The document provides an overview of the project's scope, system design, example generation, testing approach, and potential areas for improvement.
+This design document outlines the plan for developing a AI assistant focused on providing statistics and information related to [topic] using LangChain. The assistant aims to answer user questions by leveraging datasets, relevant text sources, and various other tools. The document provides an overview of the project's scope, system design, example generation, testing approach, and potential areas for improvement.
 
-*Note that this document presents a high-level overview of the system design, focusing on the overall structure and functionality. Specific implementation details and technical considerations will be addressed later.*
+### Objectives and Key Results
 
-### Objective
+The objective of this project is to create an information retrieval system that can effectively answer user queries about [topic]. 
 
-The objective of this project is to create an information retrieval system that can effectively answer user queries about [topic]. The system will utilize datasets containing statistical data and incorporate relevant open text sources to provide comprehensive and accurate answers. By employing tools such as [text summarization], SQL/CSV reading, and data visualization, the system will deliver contextualized responses tailored to different types of user inquiries.
+Objective: Answer the user question based on querying a relevant (tabular) dataset
+Key Result: At least one Q&A is based on a single (tabular) dataset, and the answer is useful.
+
+Objective: Answer the user question based on searching relevant text sources
+Key Result: At least one Q&A is based on summarizing answers from a single document that has 2 small paragraphs, and the answer is useful.
+
+Key Result: At least three Q&A are based on 10 documents describing a single event of the [Topic], and the answer is useful.
+
+Objective: Answer the user question based on a combination of both (tabular) datasets and documents
+Key Result: At least one Q&A is based on summarizing answers from a document and a dataset, and the answer is useful.
+
+Objective: Add charts when relevant
+Key Result: At least one Q&A displays useful chart in answer
 
 ### System Design
 
